@@ -1,0 +1,28 @@
+* {
+  cursor: url("images/cursor.png") 16 16, auto;
+}
+
+body{
+  background-image: url("images/port_frame_bg.jpg");
+  background-size: cover ;
+}
+
+.header{
+  background-color: rgb(166, 166, 172);
+  width: 100%;
+  height: 25px;
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* pushes clock right */
+
+  padding-right: 10px;  
+}
+
+.clock {
+  font-size: 13px;
+}
+
