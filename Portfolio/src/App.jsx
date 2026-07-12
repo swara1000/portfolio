@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import { FaWifi } from "react-icons/fa6";
+import { FaRegCommentAlt } from "react-icons/fa";
 
 export default function App() {
   const [time, setTime] = useState("");
@@ -18,8 +20,11 @@ export default function App() {
 
   return (
     <>
-      <div className="header">
+      <div className="TB">
+        <button className="Start">Start</button>
+        <FaWifi className="wifi" />
         <span className="clock">{time}</span>
+        <FaRegCommentAlt className="noti"/>
       </div>
     </>
   );
